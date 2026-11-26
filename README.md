@@ -12,3 +12,13 @@ pip install legacy-cgi
 # 3. Запустите скрипт из папки
 python main.py
 ```
+
+## Бесконечный запуск
+
+```bash
+# 1. Установите зависимости один раз:
+python -m pip install watchfiles
+
+# 2. Запускайте приложение следующей командой:
+python -m watchfiles "python main.py" .
+```
