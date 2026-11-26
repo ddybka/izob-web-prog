@@ -9,7 +9,7 @@ class WebServerHandler(BaseHTTPRequestHandler):
             self.send_header('Content-type', 'text/html; charset=utf-8')
             self.end_headers()
             output = """
-            Hello World! 123
+            Hello World!
             """
             self.wfile.write(output.encode("utf8"))
             return
