@@ -65,3 +65,8 @@ print("Сервер запущен на порту: " + str(port))
 print("Для открытия в браузере используйте адрес: http://localhost:" + str(port))
 
 server.serve_forever()
+
+#
+#
+#
+#
