@@ -10,7 +10,7 @@ class WebServerHandler(BaseHTTPRequestHandler):
             self.end_headers()
             output = """
             <link rel="stylesheet" href="/styles.css">
-            <h1>Hello World!</h1>
+            <h1>Hello World! 123</h1>
             <a href="/about">Обо мне</a>
             <a href="/pancakes">Блины</a>
             <img src="/sky.jpg" alt="sky" width="500">
@@ -48,6 +48,7 @@ class WebServerHandler(BaseHTTPRequestHandler):
             output = """
             h1 {
                 color: red;
+                
             }
 
             p {

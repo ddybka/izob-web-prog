@@ -42,6 +42,11 @@ class WebServerHandler(BaseHTTPRequestHandler):
             h1 {
                 color: red;
             }
+
+            p {
+                margin-top: 100px;
+                font-size: 100px;
+            }
             """
             self.wfile.write(output.encode("utf8"))
             return
